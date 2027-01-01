@@ -1,0 +1,9 @@
+{
+  "id": "search-navigation",
+  "name": "Search Navigation",
+  "version": "1.0.0",
+  "minAppVersion": "1.16.2",
+  "description": "Jump between text matches in the current vault search.",
+  "author": "harduino",
+  "isDesktopOnly": true
+}

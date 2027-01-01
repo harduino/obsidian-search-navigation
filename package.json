@@ -1,0 +1,36 @@
+{
+  "name": "obsidian-search-navigation",
+  "version": "1.0.0",
+  "author": "harduino",
+  "license": "MIT",
+  "repository": "github:harduino/obsidian-search-navigation",
+  "engines": {
+    "node": ">=24"
+  },
+  "overrides": {
+    "eslint-plugin-n": {
+      "minimatch": "11.0.33"
+    }
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "eslint src manifest.json --max-warnings 0",
+    "check": "npm run lint && npm test && npm run build && npm run release:check",
+    "release:check": "node scripts/verify.mjs",
+    "build": "tsc && node build.mjs",
+    "test": "node --test tests/*.mjs"
+  },
+  "devDependencies": {
+    "@codemirror/view": "6.43.13",
+    "@eslint/json": "2.1.2",
+    "esbuild": "0.28.2",
+    "eslint": "9.39.5",
+    "eslint-plugin-obsidianmd": "0.6.0",
+    "fflate": "0.8.4",
+    "obsidian": "1.16.0",
+    "prettier": "3.6.2",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.79.0"
+  }
+}
